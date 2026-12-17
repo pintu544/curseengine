@@ -1,6 +1,6 @@
 # How CurseEngine was built with Kiro
 
-*Kiroween 2026 · Skeleton Crew · solo build by Pintu Kumar*
+*Kiroween 2026 · Skeleton Crew · solo build by the maintainer*
 *Repo: https://github.com/pintu544/curseengine — the `/.kiro` folder is in the repo root, exactly as it was used.*
 
 CurseEngine's core build — Slices 1–3 plus Postgres persistence — was built in **Kiro Web sessions**: nine working sessions, roughly **50 of the 4,000 kiroween-26 credits**. Slice 4 extended it on both surfaces: further Kiro Web sessions (two new specs, persistence hardening, the `grimoire-auditor` agent) and **Kiro CLI** runs on the owner's machine (the auditor invoked by name, the completed Context7 MCP lookup, and the CurseEngine Power install and activation tests) — each recorded in its own section below. No part of the engine or the apps was written outside Kiro; the only code-adjacent work done elsewhere was deployment packaging (zip assembly, Azure settings) and an independent adversarial QA pass after each slice, whose findings were fed back into the specs and fixed in new Kiro sessions.
@@ -102,14 +102,14 @@ The main build did not use a Power: its integrations were hooks and the repo's o
 
 What was built (no `mcp.json`, nothing under `packages/` or `apps/` touched):
 
-- `plugin.json`: name `curseengine`, version `1.0.0`, author Pintu Kumar, keywords automation, rules, moderation, invoices, kiro.
+- `plugin.json`: name `curseengine`, version `1.0.0`, author the maintainer, keywords automation, rules, moderation, invoices, kiro.
 - `skills/author-a-curse/SKILL.md` plus `references/grammar.md` (verbatim copy of `docs/grammar.md`): the GrimMod and Deadbeat example curses, flat and/or evaluation, missing field = false, case-sensitive `contains`/`matches`, and install warnings for triggers that can never fire in the host.
 - `skills/audit-a-pack/SKILL.md` plus `references/inviolables.md` (copy of `.kiro/steering/inviolables.md`): the four audit classes, pointing at the `grimoire-auditor` custom agent.
 
 Test 1, install (kiro-cli 3.2.0), run from the repo root:
 
 ```
-kiro-cli powers install /home/hatch/workspace/.verify-slice4/powers/curseengine
+kiro-cli powers install workspace/.verify-slice4/powers/curseengine
 Installed power "curseengine"
 ```
 

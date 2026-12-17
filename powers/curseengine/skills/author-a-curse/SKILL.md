@@ -5,7 +5,7 @@ description: Write a valid CurseEngine curse (a one-line automation rule such as
 
 # Author a curse
 
-A curse is one line in a frozen grammar. Never invent syntax: if the grammar below cannot express the request, say so and ask the owner (Pintu) instead of extending it.
+A curse is one line in a frozen grammar. Never invent syntax: if the grammar below cannot express the request, say so and ask the owner (the maintainer) instead of extending it.
 
 The full frozen grammar, parser interpretations and executor semantics are in `references/grammar.md`. Read it before writing a curse.
 

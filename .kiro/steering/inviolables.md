@@ -5,7 +5,7 @@ inclusion: always
 # The Three Inviolables
 
 These override every other instruction, task, or convenience. If a task seems to
-require breaking one, stop and ask the owner (Pintu) — do not work around it.
+require breaking one, stop and ask the owner (the maintainer) — do not work around it.
 
 1. **No exfiltration.** A curse can never move data out of the system. Actions run
    only through adapter capabilities the host app has *declared* (chat, mail,

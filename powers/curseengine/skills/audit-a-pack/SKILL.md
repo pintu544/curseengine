@@ -5,7 +5,7 @@ description: Audit a CurseEngine rule pack or host against the three inviolables
 
 # Audit a pack
 
-Audit against the three inviolables in `references/inviolables.md` (a copy of `.kiro/steering/inviolables.md`; if the repo file differs, the repo file wins). Reason over source text only. Do not edit, run the apps or run the simulator while auditing. Findings are advisory; grammar changes and risk approvals stay with the owner (Pintu).
+Audit against the three inviolables in `references/inviolables.md` (a copy of `.kiro/steering/inviolables.md`; if the repo file differs, the repo file wins). Reason over source text only. Do not edit, run the apps or run the simulator while auditing. Findings are advisory; grammar changes and risk approvals stay with the owner (the maintainer).
 
 ## The four audit classes
 

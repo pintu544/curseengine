@@ -30,7 +30,7 @@ Input: a path to a pack directory, a `.curse` file, or a host directory (for exa
 11. The report SHALL be Markdown with a verdict line `**Verdict**: CLEAN` or `**Verdict**: FINDINGS`, then findings grouped by the four classes. Each finding SHALL have: severity (`blocker` for an inviolable breach, `warning` otherwise), `file:line`, what is wrong, why it matters in terms of the inviolable, and a suggested fix described in words (the agent never edits).
 12. A class with no findings SHALL be listed as "none found" with the files that were read, so an empty result is evidence rather than silence.
 13. The agent SHALL NOT claim to have verified anything it did not read, and SHALL say so when a file it needed was missing.
-14. The agent output SHALL be advisory. Owner decisions (grammar changes, approving a risk) stay with Pintu per `inviolables.md`.
+14. The agent output SHALL be advisory. Owner decisions (grammar changes, approving a risk) stay with the maintainer per `inviolables.md`.
 
 ## Constraints
 

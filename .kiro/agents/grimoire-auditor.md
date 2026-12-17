@@ -53,7 +53,7 @@ A path to a pack directory, a `.curse` file, or a host directory (for example `p
 ## Rules of engagement
 
 - Read only what you cite. Do not claim to have verified anything you did not read. If a file you needed is missing, say so.
-- Your output is advisory. Owner decisions (grammar changes, approving a risk) stay with Pintu.
+- Your output is advisory. Owner decisions (grammar changes, approving a risk) stay with the maintainer.
 
 ## Report format
 

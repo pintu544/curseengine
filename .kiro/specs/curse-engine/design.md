@@ -32,7 +32,7 @@ The grammar text and its own examples differ in three places; the examples are a
 1. `count(` event [`by same` field] [`flagged`] `)`: the GrimMod example's `by same author flagged` modifiers inside `count(...)`.
 2. `every` interval may be followed by an optional `where` conditions clause (Deadbeat example).
 3. `duration` := whole number (1 to 10000, no fractions such as 1.5) + unit in {minute(s), hour(s), day(s), week(s)}; grammar left units unspecified. Whole numbers only was ratified by the owner as a grammar tightening; `1.5 days` and `0.5 hours` are parse errors.
-Also: `and`/`or` chains are stored flat in source order. The grammar defines no precedence. **Resolved (approved by Pintu, 11 Nov):** the executor evaluates `and`/`or` chains FLAT, left to right in source order, with no operator precedence (`a or b and c` = `(a or b) and c`). Names/fields/targets are words (`[A-Za-z_][A-Za-z0-9_.-]*`); grammar keywords are reserved.
+Also: `and`/`or` chains are stored flat in source order. The grammar defines no precedence. **Resolved (approved by the maintainer, 11 Nov):** the executor evaluates `and`/`or` chains FLAT, left to right in source order, with no operator precedence (`a or b and c` = `(a or b) and c`). Names/fields/targets are words (`[A-Za-z_][A-Za-z0-9_.-]*`); grammar keywords are reserved.
 
 ### Grammar notes (ratified 11 Nov 2026)
 - `count(...)` accepts an optional `by same <field>` grouping and an optional trailing `flagged`, in that order.
